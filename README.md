@@ -12,7 +12,7 @@ I've been writing code for about 7 years. Mostly I build tools I actually want t
 
 - 🔨 working on [VekzyTweaks](https://github.com/Vekzy-dev/Vekzytweaks)
 - 🌱 always learning something new
-- 💬 hit me up on Discord
+- 💬 dm me on Discord
 
 ### 🌸 Featured project
 
