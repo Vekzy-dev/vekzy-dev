@@ -1,13 +1,15 @@
 <div align="center">
 
-<img src="assets/bloom.gif" width="480" alt="VekzyTweaks bloom intro">
+<img src="assets/butterfly.gif" width="480" alt="ascii butterfly">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF78A5&center=true&vCenter=true&width=560&lines=hey%2C+I'm+Vekzy+%F0%9F%91%8B;I+make+Windows+faster;C%23+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B+%E2%80%A2+Python;lazy+but+I+ship+anyway" alt="typing">
+<sub>ascii butterfly by edjonesv</sub>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=7CC4FF&center=true&vCenter=true&width=560&lines=hey%2C+I'm+Vekzy+%F0%9F%91%8B;I+make+Windows+faster;C%23+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B+%E2%80%A2+Python;lazy+but+I+ship+anyway" alt="typing">
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=Vekzy-dev&color=ff2e6c&style=flat-square&label=profile+views" alt="profile views">
-<img src="https://img.shields.io/github/followers/Vekzy-dev?style=flat-square&color=ff78a5&label=followers" alt="followers">
-<img src="https://img.shields.io/github/stars/Vekzy-dev/Vekzytweaks?style=flat-square&color=7c3aed&label=VekzyTweaks%20stars" alt="stars">
+<img src="https://komarev.com/ghpvc/?username=Vekzy-dev&color=3b82f6&style=flat-square&label=profile+views" alt="profile views">
+<img src="https://img.shields.io/github/followers/Vekzy-dev?style=flat-square&color=7cc4ff&label=followers" alt="followers">
+<img src="https://img.shields.io/github/stars/Vekzy-dev/Vekzytweaks?style=flat-square&color=1e3a8a&label=VekzyTweaks%20stars" alt="stars">
 <a href="https://discord.gg/vekzyy"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
@@ -15,7 +17,7 @@
 
 ---
 
-### 🌸 About me
+### 🦋 About me
 
 ```csharp
 var vekzy = new Developer
@@ -49,9 +51,9 @@ var vekzy = new Developer
 - 🎮 one-click presets: Safe, Recommended, Gamer max
 - 🖥️ puts your monitor on its max refresh rate
 - 🎨 themes, fonts, live preview
-- 🌸 the bloom intro you see up top
+- 🌸 an ASCII bloom intro on launch
 
-<a href="https://github.com/Vekzy-dev/Vekzytweaks/releases/latest"><img src="https://img.shields.io/badge/Download-v3.1.0-ff2e6c?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
+<a href="https://github.com/Vekzy-dev/Vekzytweaks/releases/latest"><img src="https://img.shields.io/badge/Download-v3.1.0-3b82f6?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
 <a href="https://github.com/Vekzy-dev/Vekzytweaks"><img src="https://img.shields.io/badge/Source-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
 
 </td>
@@ -73,12 +75,12 @@ var vekzy = new Developer
 ### 📊 Stats
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vekzy-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0b10&title_color=ff2e6c&icon_color=ff78a5&text_color=e6e1ec&rank_icon=github" alt="stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekzy-dev&layout=compact&hide_border=true&bg_color=0d0b10&title_color=ff2e6c&text_color=e6e1ec&langs_count=6" alt="top languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vekzy-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=7cc4ff&text_color=c9d1d9&rank_icon=github" alt="stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekzy-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b82f6&text_color=c9d1d9&langs_count=6" alt="top languages">
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Vekzy-dev&hide_border=true&background=0d0b10&ring=ff2e6c&fire=ff78a5&currStreakLabel=ff2e6c&sideLabels=e6e1ec&currStreakNum=ffffff&sideNums=ffffff&dates=9a93a5&stroke=2a2433" alt="streak">
+<img src="https://streak-stats.demolab.com?user=Vekzy-dev&hide_border=true&background=0d1117&ring=3b82f6&fire=7cc4ff&currStreakLabel=3b82f6&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=21262d" alt="streak">
 </p>
 
 <!-- contribution snake: switched on once the Snake workflow has run
@@ -108,6 +110,6 @@ var vekzy = new Developer
 
 <sub>if something I made helped you, a ⭐ or a coffee keeps the projects coming</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ff2e6c&height=110&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=110&section=footer" width="100%" alt="">
 
 </div>
