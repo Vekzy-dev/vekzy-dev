@@ -1,78 +1,113 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e6c,100:7c3aed&height=170&section=header&text=Vekzy&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=developer%20%E2%80%A2%20tinkerer%20%E2%80%A2%20windows%20tweaker&descAlignY=60&descSize=16" width="100%" alt="Vekzy">
+<img src="assets/bloom.gif" width="480" alt="VekzyTweaks bloom intro">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF78A5&center=true&vCenter=true&width=520&lines=Making+Windows+faster%2C+one+tweak+at+a+time;Building+apps+in+C%23%2C+Rust+and+more;7+years+of+breaking+and+fixing+things" alt="typing">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF78A5&center=true&vCenter=true&width=560&lines=hey%2C+I'm+Vekzy+%F0%9F%91%8B;I+make+Windows+faster;C%23+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B+%E2%80%A2+Python;lazy+but+I+ship+anyway" alt="typing">
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=Vekzy-dev&color=ff2e6c&style=flat-square&label=profile+views" alt="profile views">
+<img src="https://img.shields.io/github/followers/Vekzy-dev?style=flat-square&color=ff78a5&label=followers" alt="followers">
+<img src="https://img.shields.io/github/stars/Vekzy-dev/Vekzytweaks?style=flat-square&color=7c3aed&label=VekzyTweaks%20stars" alt="stars">
+<a href="https://discord.gg/vekzyy"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
 
 </div>
 
-### 👋 hey, I'm Vekzy
+---
 
-I've been writing code for about 7 years. Mostly I build tools I actually want to use: Windows apps, utilities and whatever idea won't leave my head. Currently working on **VekzyTweaks**, a Windows optimizer where every tweak can be undone.
+### 🌸 About me
 
-- 🔨 working on [VekzyTweaks](https://github.com/Vekzy-dev/Vekzytweaks)
-- 🌱 always learning something new
-- 💬 dm me on Discord
+```csharp
+var vekzy = new Developer
+{
+    Name     = "Vekzy",
+    Coding   = "7 years and counting",
+    Building = "VekzyTweaks, a Windows optimizer you can actually undo",
+    Stack    = new[] { "C#", "Rust", "C++", "Python", "TypeScript" },
+    Likes    = new[] { "fast PCs", "clean UIs", "ASCII art" },
+    Vibe     = "lazy, but ships anyway",
+    Contact  = "dm me on Discord",
+};
+```
 
-### 🌸 Featured project
+---
 
+### 🚀 Featured: VekzyTweaks
+
+<table>
+<tr>
+<td width="55%">
 <a href="https://github.com/Vekzy-dev/Vekzytweaks">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vekzy-dev&repo=Vekzytweaks&bg_color=0d0b10&title_color=ff2e6c&icon_color=ff78a5&text_color=e6e1ec&border_color=2a2433" alt="VekzyTweaks">
+<img src="https://raw.githubusercontent.com/Vekzy-dev/Vekzytweaks/main/assets/screenshot-dashboard.png" alt="VekzyTweaks dashboard">
 </a>
+</td>
+<td width="45%">
 
-> A Windows 10/11 optimizer with a real GUI: ~270 reversible tweaks, one-click presets, max refresh rate, themes, and an ASCII flower intro. [**Download →**](https://github.com/Vekzy-dev/Vekzytweaks/releases/latest)
+**A Windows 10/11 optimizer with a real GUI.**
 
-### 🛠️ What I use
+- ⚡ ~270 tweaks, every single one reversible
+- 🎮 one-click presets: Safe, Recommended, Gamer max
+- 🖥️ puts your monitor on its max refresh rate
+- 🎨 themes, fonts, live preview
+- 🌸 the bloom intro you see up top
 
-<p>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET">
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
-<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<a href="https://github.com/Vekzy-dev/Vekzytweaks/releases/latest"><img src="https://img.shields.io/badge/Download-v3.1.0-ff2e6c?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a>
+<a href="https://github.com/Vekzy-dev/Vekzytweaks"><img src="https://img.shields.io/badge/Source-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛠️ Tech I use
+
+<p align="center">
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,rust,cpp,c,py,java,lua,ts,js,react,nodejs,html,css,powershell,git,github,vscode,visualstudio,windows&perline=10&theme=dark" alt="skills">
+</a>
 </p>
+
+---
 
 ### 📊 Stats
 
-<p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vekzy-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0b10&title_color=ff2e6c&icon_color=ff78a5&text_color=e6e1ec" alt="stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekzy-dev&layout=compact&hide_border=true&bg_color=0d0b10&title_color=ff2e6c&text_color=e6e1ec" alt="top languages">
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vekzy-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0b10&title_color=ff2e6c&icon_color=ff78a5&text_color=e6e1ec&rank_icon=github" alt="stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vekzy-dev&layout=compact&hide_border=true&bg_color=0d0b10&title_color=ff2e6c&text_color=e6e1ec&langs_count=6" alt="top languages">
 </p>
 
+<p align="center">
 <img src="https://streak-stats.demolab.com?user=Vekzy-dev&hide_border=true&background=0d0b10&ring=ff2e6c&fire=ff78a5&currStreakLabel=ff2e6c&sideLabels=e6e1ec&currStreakNum=ffffff&sideNums=ffffff&dates=9a93a5&stroke=2a2433" alt="streak">
+</p>
+
+<!-- contribution snake: switched on once the Snake workflow has run
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vekzy-dev/vekzy-dev/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vekzy-dev/vekzy-dev/output/snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Vekzy-dev/vekzy-dev/output/snake-dark.svg">
+</picture>
+</p>
+-->
+
+---
 
 ### 🌐 Find me
 
-<p>
+<p align="center">
 <a href="https://discord.gg/vekzyy"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://youtube.com/c/ItsVekzyy"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://tiktok.com/@vekzylarp"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
 <a href="https://reddit.com/user/Glad_Bag_8218"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
 <a href="https://pinterest.com/Vekzyy"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"></a>
-</p>
-
-### 💖 Support
-
-If something I made helped you out, a coffee keeps the projects coming.
-
 <a href="https://ko-fi.com/vekzy"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
+</p>
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Vekzy-dev&color=ff2e6c&style=for-the-badge&label=PROFILE+VIEWS" alt="visitors">
+<sub>if something I made helped you, a ⭐ or a coffee keeps the projects coming</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ff2e6c&height=100&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ff2e6c&height=110&section=footer" width="100%" alt="">
 
 </div>
