@@ -2,7 +2,6 @@
 
 <img src="assets/butterfly.gif" width="480" alt="ascii butterfly">
 
-<sub>ascii butterfly by edjonesv</sub>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=7CC4FF&center=true&vCenter=true&width=560&lines=hey%2C+I'm+Vekzy+%F0%9F%91%8B;I+make+Windows+faster;C%23+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B+%E2%80%A2+Python;lazy+but+I+ship+anyway" alt="typing">
 
